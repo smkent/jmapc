@@ -7,7 +7,7 @@ A [JMAP][jmapio] client library for Python
 [![Python](https://img.shields.io/pypi/pyversions/jmapc)](https://pypi.org/project/jmapc/)
 [![CI](https://github.com/smkent/jmapc/actions/workflows/ci.yaml/badge.svg)](https://github.com/smkent/jmapc/actions/workflows/ci.yaml)
 [![Coverage](https://codecov.io/gh/smkent/jmapc/branch/main/graph/badge.svg)](https://codecov.io/gh/smkent/jmapc)
-[![Renovate](https://img.shields.io/badge/renovate-enabled-brightgreen?logo=renovatebot)](https://renovatebot.com)
+[![Renovate](https://img.shields.io/badge/renovate-enabled-brightgreen?logo=renovate&logoColor=white)](https://renovatebot.com)
 [![GitHub stars](https://img.shields.io/github/stars/smkent/jmapc?style=social)](https://github.com/smkent/jmapc)
 
 [![jmapc][logo]](#)
