@@ -1,10 +1,11 @@
 # Changes here will be overwritten by Copier
-_commit: v0.44.0
+_commit: v0.48.3
 _src_path: gh:smkent/copier-project
 copyright_holder: Stephen Kent
 copyright_license: GPL-3.0-only
 copyright_year: '2022'
-enable_coverage: true
+dependency_cooldown: P1W
+enable_coverage: normal
 enable_docs: true
 enable_features:
 - syrupy
